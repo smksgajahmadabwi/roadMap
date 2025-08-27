@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peta Jalan SMK Gajah Mada Banyuwangi 2025-2029</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #004d40; /* Dark Teal - inspired by Kemendikbud */
+            --secondary-color: #00897b; /* Medium Teal */
+            --accent-color: #ffb300; /* Amber - for highlights */
+            --text-color: #333;
+            --light-text-color: #f4f4f4;
+            --background-light: #e0f2f1; /* Light teal background */
+            --background-dark: #002d24; /* Even darker teal */
+            --card-background: #ffffff;
+            --border-color: #bdbdbd;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--background-light);
+            color: var(--text-color);
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        /* Cover Page Styling */
+        #cover-page {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(rgba(0, 77, 64, 0.7), rgba(0, 77, 64, 0.8)), url('https://source.unsplash.com/1920x1080/?vocational-school-indonesia,education') no-repeat center center fixed; /* Dynamic background image */
+            background-size: cover;
+            color: var(--light-text-color);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            animation: fadeIn 1s ease-in-out;
+            padding: 20px; /* Add some padding for smaller screens */
+            box-sizing: border-box; /* Include padding in element's total width and height */
+        }
+
+        #cover-page .logo {
+            width: 120px; /* Smaller for better responsiveness */
+            height: 120px;
+            margin-bottom: 20px; /* Smaller margin */
+            border-radius: 50%;
+            object-fit: cover;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+            animation: bounceIn 1s ease-out 0.5s forwards;
+            opacity: 0;
+            background-color: white; /* Fallback for logo if image doesn't load */
+            padding: 5px;
+        }
+
+        #cover-page h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 3em; /* Adjusted for responsiveness */
+            margin: 0 0 8px 0;
+            font-weight: 700;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+            animation: slideInUp 1s ease-in-out 0.8s forwards;
+            opacity: 0;
+            max-width: 90%; /* Ensure text fits on smaller screens */
+            line-height: 1.2;
+        }
+
+        #cover-page h2 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.8em; /* Adjusted for responsiveness */
+            margin: 0 0 20px 0;
+            font-weight: 400;
+            text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.7);
+            animation: slideInUp 1s ease-in-out 1s forwards;
+            opacity: 0;
+            max-width: 90%;
+        }
+
+        #cover-page p {
+            font-size: 1.1em; /* Adjusted for responsiveness */
+            font-weight: 300;
+            margin-bottom: 40px;
+            max-width: 700px; /* Reduced max-width */
+            animation: slideInUp 1s ease-in-out 1.2s forwards;
+            opacity: 0;
+            padding: 0 15px; /* Add padding to prevent text from touching edges */
+        }
+
+        .cover-button {
+            background-color: var(--accent-color);
+            color: var(--primary-color);
+            border: none;
+            padding: 15px 30px; /* Adjusted padding */
+            font-size: 1.1em; /* Adjusted font size */
+            font-weight: 700;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+            box-shadow: 0 5px 12px rgba(0, 0, 0, 0.4);
+            animation: slideInUp 1s ease-in-out 1.4s forwards;
+            opacity: 0;
+        }
+
+        .cover-button:hover {
+            background-color: #ffc107; /* Lighter amber */
+            transform: translateY(-3px);
+        }
+        
+        /* Removed .draft-badge styling entirely */
+
+        /* Media Queries for Cover Page */
+        @media (max-width: 768px) {
+            #cover-page h1 {
+                font-size: 2.5em;
+            }
+            #cover-page h2 {
+                font-size: 1.5em;
+            }
+            #cover-page p {
+                font-size: 1em;
+                margin-bottom: 30px;
+            }
+            .cover-button {
+                padding: 12px 25px;
+                font-size: 1em;
+            }
+            #cover-page .logo {
+                width: 100px;
+                height: 100px;
+                margin-bottom: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            #cover-page h1 {
+                font-size: 2em;
+            }
+            #cover-page h2 {
+                font-size: 1.2em;
+            }
+            #cover-page p {
+                font-size: 0.9em;
+                margin-bottom: 25px;
+            }
+            .cover-button {
+                padding: 10px 20px;
+                font-size: 0.9em;
+            }
+            #cover-page .logo {
+                width: 80px;
+                height: 80px;
+            }
+        }
+
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideInUp {
+            from { transform: translateY(80px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        @keyframes bounceIn {
+            0% { transform: scale(0.3); opacity: 0; }
+            50% { transform: scale(1.1); opacity: 1; }
+            70% { transform: scale(0.95); }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        /* Roadmap Container Styling */
+        .roadmap-container {
+            display: none; /* Hidden by default, shown after cover page */
+            max-width: 1200px;
+            margin: 40px auto;
+            background-color: var(--card-background);
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .tabs {
+            display: flex;
+            border-bottom: 2px solid var(--border-color);
+            background-color: var(--primary-color);
+            border-top-left-radius: 15px;
+            border-top-right-radius: 15px;
+        }
+
+        .tab-button {
+            padding: 20px 25px;
+            cursor: pointer;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.05em;
+            font-weight: 600;
+            color: var(--light-text-color);
+            background-color: transparent;
+            border: none;
+            flex-grow: 1;
+            text-align: center;
+            transition: background-color 0.3s ease, color 0.3s ease;
+            white-space: nowrap; /* Prevent wrapping */
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        @media (max-width: 768px) {
+            .tab-button {
+                font-size: 0.85em;
+                padding: 15px 10px;
+            }
+        }
+
+
+        .tab-button:hover:not(.active) {
+            background-color: var(--secondary-color);
+        }
+
+        .tab-button.active {
+            background-color: var(--secondary-color);
+            color: var(--accent-color);
+            border-bottom: 4px solid var(--accent-color);
+            margin-bottom: -2px; /* to make border-bottom appear seamlessly */
+        }
+
+        .tab-content {
+            padding: 30px;
+            display: none;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        .tab-content h2 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2.4em;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            border-bottom: 3px solid var(--border-color);
+            padding-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .tab-content h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.8em;
+            color: var(--secondary-color);
+            margin-top: 35px;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        .tab-content h4 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.3em;
+            color: var(--primary-color);
+            margin-top: 25px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .content-section {
+            background-color: var(--background-light);
+            border-left: 6px solid var(--accent-color);
+            padding: 25px 30px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+
+        .content-section p, .content-section ul, .content-section ol {
+            font-size: 1.05em;
+            margin-bottom: 10px;
+        }
+
+        .content-section ul, .content-section ol {
+            list-style-type: disc;
+            padding-left: 25px;
+        }
+
+        .content-section ol {
+            list-style-type: decimal;
+        }
+
+        .content-section li {
+            margin-bottom: 8px;
+        }
+
+        .school-logo-small {
+            height: 40px;
+            vertical-align: middle;
+            margin-right: 10px;
+            border-radius: 50%;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+            background-color: var(--primary-color);
+            color: var(--light-text-color);
+            font-size: 0.95em;
+            border-bottom-left-radius: 15px;
+            border-bottom-right-radius: 15px;
+        }
+
+        .footer a {
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Flowchart Specific Styling */
+        .flowchart-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            background-color: #f0fdfc;
+            border-radius: 10px;
+            box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.05);
+            margin-top: 30px;
+            position: relative; /* For absolute positioning of arrows */
+        }
+
+        .flow-node {
+            background-color: #fff;
+            border: 2px solid var(--secondary-color);
+            border-radius: 8px;
+            padding: 15px 25px;
+            margin: 10px 0;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            font-weight: 600;
+            color: var(--primary-color);
+            min-width: 250px;
+            max-width: 90%;
+            position: relative;
+            box-sizing: border-box;
+        }
+        .flow-node.start-end {
+            background-color: var(--accent-color);
+            color: var(--primary-color);
+            border-color: var(--accent-color);
+            border-radius: 50px;
+            padding: 10px 30px;
+        }
+        .flow-node.decision {
+            background-color: #ffe082;
+            color: var(--primary-color);
+            border-color: var(--accent-color);
+            clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+            padding: 20px 25px;
+            margin: 20px 0;
+            min-width: 200px;
+            min-height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .flow-node.process-group {
+            background-color: #e8f5e9;
+            border-color: #43a047;
+            padding: 15px 20px;
+            font-weight: normal;
+        }
+        .flow-node.process-group strong {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        .flow-arrow {
+            width: 0;
+            height: 30px;
+            border-left: 2px solid var(--secondary-color);
+            margin: 0 auto;
+            position: relative;
+        }
+        .flow-arrow::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: -5px;
+            width: 0;
+            height: 0;
+            border-left: 5px solid transparent;
+            border-right: 5px solid transparent;
+            border-top: 10px solid var(--secondary-color);
+        }
+
+        .flow-lane {
+            display: flex;
+            justify-content: space-around;
+            width: 100%;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+        .flow-sub-node {
+            background-color: #f3fcfc;
+            border: 1px dashed var(--secondary-color);
+            border-radius: 5px;
+            padding: 10px 15px;
+            margin: 10px;
+            flex-basis: 30%;
+            min-width: 180px;
+            text-align: center;
+            font-size: 0.9em;
+            color: var(--text-color);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            box-sizing: border-box;
+        }
+
+        /* ----- Start of Decision Branch Fix ----- */
+        .decision-branch-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            margin: -10px 0 10px 0; /* Adjust vertical spacing */
+        }
+
+        .decision-lines {
+            display: flex;
+            justify-content: space-between;
+            width: 80%; /* Width of the horizontal line */
+            height: 40px; /* Space for vertical lines and labels */
+            position: relative;
+        }
+
+        .decision-line-path {
+            position: absolute;
+            top: 0;
+            height: 100%;
+            border-left: 2px solid var(--secondary-color);
+            width: 0;
+        }
+        .decision-line-path.left { left: 10%; } /* Adjust for decision node width */
+        .decision-line-path.right { right: 10%; } /* Adjust for decision node width */
+
+        .decision-label {
+            position: absolute;
+            font-size: 0.9em;
+            font-weight: 600;
+            white-space: nowrap;
+            top: 5px; /* Adjust vertical position */
+        }
+        .decision-label.left {
+            left: calc(10% - 30px); /* Position label relative to its line */
+            color: #43a047; /* Green for Yes */
+            text-align: right;
+            width: 40px;
+        }
+        .decision-label.right {
+            right: calc(10% - 30px); /* Position label relative to its line */
+            color: #d32f2f; /* Red for No */
+            text-align: left;
+            width: 40px;
+        }
+
+        .decision-horizontal-join {
+            width: 80%; /* Same width as decision-lines */
+            border-top: 2px solid var(--secondary-color);
+            margin-top: -15px; /* Overlap with vertical lines */
+            position: relative;
+        }
+        .decision-horizontal-join::after { /* Arrow pointing down from horizontal line */
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 0;
+            border-left: 5px solid transparent;
+            border-right: 5px solid transparent;
+            border-top: 10px solid var(--secondary-color);
+        }
+
+        .flow-parallel-nodes {
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+            margin-top: 10px;
+            flex-wrap: wrap;
+        }
+        .flow-parallel-nodes .flow-node {
+            flex-basis: 48%;
+            margin: 5px 0;
+        }
+        /* ----- End of Decision Branch Fix ----- */
+
+
+        /* Media Queries for Flowchart */
+        @media (max-width: 768px) {
+            .flow-node, .flow-sub-node {
+                min-width: unset;
+                width: 95%;
+                padding: 10px 15px;
+                font-size: 0.9em;
+            }
+            .flow-node.decision {
+                min-width: 150px;
+                min-height: 80px;
+                padding: 15px;
+            }
+            .flow-lane, .flow-parallel-nodes {
+                flex-direction: column;
+                align-items: center;
+            }
+            .flow-sub-node, .flow-parallel-nodes .flow-node {
+                width: 95%;
+                flex-basis: auto;
+            }
+
+            /* Adjust branching for vertical flow on small screens */
+            .decision-branch-wrapper {
+                flex-direction: column;
+                align-items: center;
+                width: 100%;
+                margin: -10px auto 10px auto;
+            }
+            .decision-lines {
+                flex-direction: column;
+                align-items: center;
+                height: auto; /* Allow height to adjust */
+                width: 100%;
+                margin: 0;
+            }
+            .decision-line-path {
+                width: 0;
+                height: 30px; /* Vertical line length */
+                border-left: 2px solid var(--secondary-color);
+                position: static; /* Reset absolute positioning */
+                margin: 5px auto;
+            }
+            .decision-line-path.left, .decision-line-path.right {
+                left: auto; right: auto;
+            }
+            .decision-label {
+                position: absolute;
+                top: 5px; /* Adjust vertical position */
+                left: -35px; /* Position to the left of the line */
+                right: auto;
+                text-align: right;
+                width: 40px;
+            }
+            .decision-label.right { /* Place "Tidak" on the right side if vertical flow */
+                left: auto;
+                right: -35px;
+                text-align: left;
+            }
+            .decision-horizontal-join {
+                display: none; /* Hide horizontal connector on small screens */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cover Page -->
+    <div id="cover-page">
+        <!-- Removed .draft-badge -->
+        <img src="LOGO_GM.png" alt="Logo SMK Gajah Mada Banyuwangi" class="logo">
+        <h1>PETA JALAN</h1>
+        <h1>PENGEMBANGAN SMK GAJAH MADA BANYUWANGI</h1>
+        <h2>2025 - 2029</h2>
+        <p>Mewujudkan Lulusan SMK Gajah Mada Banyuwangi yang Kompeten, Berkarakter, dan Berdaya Saing Global Melalui Ekosistem Pendidikan Vokasi yang Adaptif dan Kolaboratif.</p>
+        <button class="cover-button" onclick="showRoadmap()">Lihat Peta Jalan</button>
+    </div>
+
+    <!-- Roadmap Container -->
+    <div class="roadmap-container" id="roadmapContainer">
+        <div class="tabs">
+            <button class="tab-button active" data-tab="tab1">1. Visi, Misi & Lulusan</button>
+            <button class="tab-button" data-tab="tab2">2. Analisis & Tantangan</button>
+            <button class="tab-button" data-tab="tab3">3. Strategi Pengembangan</button>
+            <button class="tab-button" data-tab="tab4">4. Target & IKU</button>
+            <button class="tab-button" data-tab="tab5">5. Diagram Alir & Keberlanjutan</button>
+        </div>
+
+        <div id="tab1" class="tab-content active">
+            <h2>Bab 1: Visi, Misi, dan Profil Lulusan</h2>
+            <div class="content-section">
+                <h3>Visi Satuan Pendidikan SMK Gajah Mada Banyuwangi 2029</h3>
+                <p>"Mewujudkan lulusan SMK Gajah Mada Banyuwangi yang unggul, berkarakter kuat, kompeten, mandiri dan berdaya saing global, melalui penguasaan kompetensi profesional yang relevan dengan kebutuhan dunia kerja serta keterampilan abad ke-21 yang inovatif."</p>
+                <p>Visi tersebut dapat dijelaskan sebagai berikut :</p>
+                <ul>
+                    <li><strong>Unggul:</strong> Secara ilmiah, keunggulan dapat diukur melalui standar kinerja yang melampaui rata-rata. Ini mengacu pada <em>outcomes</em> (hasil) yang terukur, seperti nilai ujian, sertifikasi profesi, atau keberhasilan dalam kompetisi.</li>
+                    <li><strong>Kompeten:</strong> kompetensi profesional merujuk pada penguasaan <em>hard skills</em> (keterampilan teknis spesifik) yang relevan dengan kebutuhan industri. Kurikulum dan asesmen di sekolah rancang berdasarkan standar kompetensi kerja nasional (SKKNI) atau standar internasional yang diakui.</li>
+                    <li><strong>Berkarakter Kuat:</strong> berhubungan dengan Penguatan Pendidikan Karakter (PPK) yang didasarkan pada teori psikologi pendidikan. Karakter meliputi nilai-nilai moral dan etika (integritas, tanggung jawab) serta <em>soft skills</em> (kerja sama, kepemimpinan). Pengembangan karakter ini menggunakan pendekatan pendidikan holistik, yang mengintegrasikan pembelajaran kognitif (pengetahuan), afektif (sikap), dan psikomotorik (keterampilan).</li>
+                    <li><strong>Mandiri:</strong> memiliki keyakinan pada kemampuan mereka untuk mencapai tujuan, sehingga mereka mampu mengambil inisiatif, memecahkan masalah, dan beradaptasi tanpa ketergantungan yang berlebihan.</li>
+                    <li><strong>Berdaya Saing Global:</strong> merupakan hasil dari relevansi kurikulum dengan kebutuhan pasar tenaga kerja internasional. Daya saing global dapat diukur dengan kemampuan lulusan untuk memenuhi standar industri yang berlaku di berbagai negara. Ini mencakup penguasaan bahasa asing, pemahaman budaya kerja lintas negara, dan sertifikasi profesi yang diakui secara global.</li>
+                    <li><strong>Keterampilan Abad ke-21:</strong> merujuk pada kerangka kerja dalam pendidikan modern, seperti 4C:
+                        <ol>
+                            <li><strong>Critical Thinking (Berpikir Kritis):</strong> yakni kemampuan menganalisis informasi dan membuat keputusan logis.</li>
+                            <li><strong>Creativity (Kreativitas):</strong> yakni kemampuan menghasilkan ide-ide baru dan orisinal.</li>
+                            <li><strong>Collaboration (Kolaborasi):</strong> yaitu kemampuan bekerja sama dalam tim secara efektif.</li>
+                            <li><strong>Communication (Komunikasi):</strong> yaitu kemampuan menyampaikan ide dengan jelas dan persuasif.</li>
+                        </ol>
+                    </li>
+                    <li><strong>Inovatif:</strong> menekankan pada penerapan keterampilan 4C untuk menciptakan solusi baru, sejalan dengan teori desain berpikir (design thinking) yang mengajarkan individu untuk berempati, mendefinisikan masalah, menguji ide, dan mengimplementasikannya.</li>
+                </ul>
+            </div>
+            <div class="content-section">
+                <h3>Misi Pengembangan</h3>
+                <ul>
+                    <li>Mengembangkan kurikulum berbasis industri 4.0 dan kebutuhan pasar kerja masa depan melalui kemitraan DUDI (Dunia Usaha dan Dunia Industri), dengan fokus pada konsentrasi keahlian <strong>Teknik Kendaraan Ringan, Teknik Audio Video, Teknik Sepeda Motor, Teknik Komputer dan Jaringan, Desain Komunikasi Visual, Akuntansi, dan Manajemen Perkantoran</strong>.</li>
+                    <li>Meningkatkan kompetensi profesional dan pedagogis guru serta tenaga kependidikan melalui program pelatihan dan sertifikasi berkelanjutan yang relevan dengan masing-masing konsentrasi keahlian.</li>
+                    <li>Menyediakan sarana dan prasarana pembelajaran berbasis teknologi terkini yang mendukung Teaching Factory dan pembelajaran praktik inovatif di semua konsentrasi keahlian.</li>
+                    <li>Membangun ekosistem pembelajaran yang kondusif, inklusif, dan berorientasi pada pengembangan karakter Pelajar Pancasila di seluruh program studi.</li>
+                    <li>Memperkuat kolaborasi strategis dengan DUDI, pemerintah daerah, dan masyarakat untuk optimalisasi penyerapan lulusan dan pengembangan sekolah, khususnya untuk konsentrasi keahlian yang dimiliki.</li>
+                </ul>
+            </div>
+            <div class="content-section">
+                <h3>Profil Lulusan Unggul Berkarakter Pancasila</h3>
+                <p>Lulusan SMK Gajah Mada Banyuwangi adalah individu yang:</p>
+                <ul>
+                    <li><strong>Beriman & Bertakwa:</strong> Memiliki integritas moral, etika kerja, dan menjunjung tinggi nilai-nilai agama.</li>
+                    <li><strong>Mandiri:</strong> Mampu belajar sepanjang hayat, berinisiatif, dan memiliki jiwa kewirausahaan.</li>
+                    <li><strong>Bernalar Kritis:</strong> Mampu memecahkan masalah, mengambil keputusan, dan berpikir analitis.</li>
+                    <li><strong>Kreatif:</strong> Inovatif dalam menciptakan solusi dan beradaptasi dengan perubahan teknologi.</li>
+                    <li><strong>Bergotong Royong:</strong> Mampu bekerja sama dalam tim, memiliki empati, dan berkontribusi positif di masyarakat.</li>
+                    <li><strong>Berkebinekaan Global:</strong> Menghargai keberagaman, memiliki wawasan global, dan siap bersaing di kancah internasional.</li>
+                    <li><strong>Kompeten Teknis:</strong> Menguasai keterampilan spesifik bidang keahliannya sesuai standar industri pada konsentrasi <strong>Teknik Kendaraan Ringan, Teknik Audio Video, Teknik Sepeda Motor, Teknik Komputer dan Jaringan, Desain Komunikasi Visual, Akuntansi, dan Manajemen Perkantoran</strong>.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div id="tab2" class="tab-content">
+            <h2>Bab 2: Analisis Kondisi dan Tantangan</h2>
+            <div class="content-section">
+                <h3>Analisis Tren Industri & Kebutuhan Pasar Kerja (2025-2029)</h3>
+                <ul>
+                    <li><strong>Sektor Ekonomi Unggulan Daerah:</strong> Identifikasi sektor-sektor kunci di Banyuwangi (pariwisata, pertanian, perikanan, industri kreatif, manufaktur, perdagangan jasa) dan proyeksi pertumbuhan yang akan membutuhkan tenaga kerja vokasi, terutama yang terkait dengan konsentrasi keahlian SMK Gajah Mada Banyuwangi.</li>
+                    <li><strong>Kebutuhan Keterampilan:</strong> Permintaan DUDI akan keterampilan digital (data analysis, IoT, AI dasar), soft skills (komunikasi, kolaborasi, problem-solving), dan adaptabilitas yang tinggi pada lulusan Teknik Kendaraan Ringan, Teknik Audio Video, Teknik Sepeda Motor, Teknik Komputer dan Jaringan, Desain Komunikasi Visual, Akuntansi, dan Manajemen Perkantoran.</li>
+                    <li><strong>Perkembangan Teknologi:</strong> Adopsi teknologi industri 4.0 (otomatisasi, robotika sederhana, AR/VR dalam simulasi) yang mempengaruhi bidang otomotif, elektronika, TIK, dan desain, memerlukan penyesuaian kurikulum dan peralatan praktik yang signifikan.</li>
+                    <li><strong>Tantangan Demografi:</strong> Persaingan ketat lulusan di pasar kerja, pentingnya jiwa kewirausahaan sebagai solusi untuk menciptakan lapangan kerja, dan optimalisasi bonus demografi melalui pendidikan vokasi yang relevan.</li>
+                </ul>
+            </div>
+            <div class="content-section">
+                <h3>Evaluasi Internal SMK Gajah Mada Banyuwangi Saat Ini</h3>
+                <ul>
+                    <li><strong>Kurikulum:</strong> Sebagian besar kurikulum telah mengadopsi standar nasional, namun perlu diperbarui secara berkala agar lebih relevan dengan DUDI, terutama dalam integrasi elemen digital dan green skills untuk semua konsentrasi keahlian.</li>
+                    <li><strong>Guru & Tendik:</strong> Mayoritas guru memiliki kualifikasi pendidikan yang baik, namun sebagian perlu peningkatan kompetensi di bidang teknologi terkini dan metodologi pedagogi inovatif (misal: project-based learning, problem-based learning) yang spesifik untuk konsentrasi keahlian seperti Teknik Kendaraan Ringan, Teknik Audio Video, TKJ, DKV, dll.</li>
+                    <li><strong>Sarana & Prasarana:</strong> Fasilitas cukup memadai untuk praktik dasar, namun perlu modernisasi peralatan sesuai standar industri 4.0 dan pengembangan laboratorium/bengkel sebagai Teaching Factory yang produktif untuk setiap konsentrasi keahlian.</li>
+                    <li><strong>Kemitraan DUDI:</strong> Sudah ada kerja sama magang dan penyaluran lulusan, namun belum optimal dalam co-creation kurikulum, dukungan sarpras, dan riset terapan bersama yang spesifik per konsentrasi keahlian.</li>
+                    <li><strong>Manajemen:</strong> Tata kelola sudah transparan, namun perlu peningkatan sistem informasi data untuk pengambilan keputusan yang lebih cepat dan akuntabel.</li>
+                    <li><strong>Lulusan:</strong> Tingkat penyerapan lulusan cukup baik, namun perlu peningkatan kualitas soft skills, kemampuan adaptasi, dan jiwa kewirausahaan agar lebih kompetitif di bidang masing-masing.</li>
+                </ul>
+            </div>
+            <div class="content-section">
+                <h3>Identifikasi Kesenjangan & Tantangan Utama</h3>
+                <ul>
+                    <li><strong>Kesenjangan Kompetensi Lulusan:</strong> Perbedaan antara keterampilan yang diajarkan di sekolah dan keterampilan riil yang dibutuhkan oleh industri yang berkembang pesat di setiap konsentrasi keahlian (TKR, TAV, TSM, TKJ, DKV, Akuntansi, MP).</li>
+                    <li><strong>Modernisasi Sarana & Prasarana:</strong> Keterbatasan anggaran untuk pengadaan, pemeliharaan, dan pembaruan peralatan praktik yang canggih dan sesuai standar industri terbaru untuk masing-masing bengkel/laboratorium konsentrasi keahlian.</li>
+                    <li><strong>Pengembangan Profesionalisme Guru:</strong> Memastikan guru selalu up-to-date dengan perkembangan teknologi dan metodologi pembelajaran vokasi yang efektif, khususnya dalam bidang TKR, TAV, TSM, TKJ, DKV, Akuntansi, dan Manajemen Perkantoran.</li>
+                    <li><strong>Optimalisasi Kemitraan:</strong> Mengubah kemitraan DUDI dari sekadar formalitas menjadi kolaborasi yang lebih mendalam dan saling menguntungkan (link & match) yang spesifik untuk setiap konsentrasi keahlian.</li>
+                    <li><strong>Penguatan Karakter & Soft Skills:</strong> Integrasi pendidikan karakter yang lebih efektif di seluruh mata pelajaran dan kegiatan ekstrakurikuler agar lulusan memiliki daya saing holistik.</li>
+                    <li><strong>Percepatan Adaptasi Teknologi:</strong> Kesiapan sekolah dalam mengadopsi dan mengimplementasikan teknologi pendidikan baru dan teknologi industri yang relevan dengan konsentrasi keahlian yang ada.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div id="tab3" class="tab-content">
+            <h2>Bab 3: Strategi Peningkatan Kualitas</h2>
+            <div class="content-section">
+                <h3>Pilar 1: Kurikulum & Pembelajaran Adaptif</h3>
+                <ul>
+                    <li><strong>Pengembangan Kurikulum Berbasis DUDI:</strong>
+                        <ul>
+                            <li>Revisi kurikulum secara berkala dengan melibatkan pakar DUDI dari sektor otomotif, elektronika, TIK, kreatif, dan administrasi bisnis untuk memastikan relevansi dengan standar kompetensi industri dan kebutuhan pasar kerja (co-creation).</li>
+                            <li>Integrasi mata pelajaran khusus yang memperkenalkan teknologi industri 4.0 (IoT, AI dasar, Big Data), green skills, dan keberlanjutan yang relevan dengan setiap konsentrasi keahlian (misalnya, teknologi kendaraan listrik untuk TKR/TSM, digital marketing untuk DKV/Akuntansi/MP).</li>
+                        </ul>
+                    </li>
+                    <li><strong>Implementasi Teaching Factory & Project-Based Learning:</strong>
+                        <ul>
+                            <li>Mengembangkan dan mengoptimalkan unit Teaching Factory yang menghasilkan produk/jasa riil sesuai standar industri untuk setiap konsentrasi keahlian (misalnya, bengkel servis TKR/TSM, studio produksi TAV/DKV, jasa akuntansi/manajemen kantor).</li>
+                            <li>Menerapkan model pembelajaran Project-Based Learning secara konsisten di semua program keahlian untuk mengembangkan keterampilan pemecahan masalah dan kolaborasi siswa.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Integrasi Literasi Digital & Soft Skills:</strong>
+                        <ul>
+                            <li>Memasukkan modul literasi digital, computational thinking, dan soft skills (komunikasi, kolaborasi, kreativitas, pemecahan masalah) ke dalam seluruh mata pelajaran, bukan hanya sebagai tambahan.</li>
+                            <li>Mengadakan lokakarya dan simulasi untuk melatih soft skills secara praktis yang disesuaikan dengan konteks kerja masing-masing konsentrasi keahlian.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Pembelajaran Inklusif & Berpusat pada Siswa:</strong>
+                        <ul>
+                            <li>Menerapkan pendekatan pembelajaran yang mengakomodasi gaya belajar siswa yang beragam dan memastikan semua siswa mendapatkan dukungan optimal.</li>
+                            <li>Mendorong peran aktif siswa sebagai agen pembelajaran (student agency) dalam proses pendidikan.</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            <div class="content-section">
+                <h3>Pilar 2: Sumber Daya Manusia Unggul (Guru & Tendik)</h3>
+                <ul>
+                    <li><strong>Program Peningkatan Kompetensi Guru:</strong>
+                        <ul>
+                            <li>Pelatihan dan sertifikasi guru sesuai standar kompetensi industri yang relevan untuk setiap konsentrasi keahlian (misalnya, sertifikasi montir profesional untuk guru TKR/TSM, sertifikasi ahli jaringan untuk guru TKJ).</li>
+                            <li>Program magang guru secara berkala di DUDI terkait untuk memperbarui wawasan dan keterampilan praktis.</li>
+                            <li>Pengembangan modul ajar inovatif dan digital oleh guru yang sesuai dengan kurikulum adaptif.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Pemberdayaan Kepala Sekolah & Tendik:</strong>
+                        <ul>
+                            <li>Pelatihan kepemimpinan instruksional bagi kepala sekolah untuk menjadi agen perubahan dan manajer inovasi.</li>
+                            <li>Peningkatan kapasitas tenaga kependidikan dalam manajemen sekolah modern, sistem informasi, dan layanan siswa.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Kolaborasi Antar Guru:</strong>
+                        <ul>
+                            <li>Membentuk komunitas belajar profesional (Professional Learning Community) yang aktif untuk berbagi praktik terbaik, riset terapan, dan inovasi pembelajaran antar konsentrasi keahlian.</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            <div class="content-section">
+                <h3>Pilar 3: Optimalisasi Sarana Prasarana & Teknologi</h3>
+                <ul>
+                    <li><strong>Modernisasi Laboratorium & Bengkel:</strong>
+                        <ul>
+                            <li>Pengadaan dan peningkatan peralatan praktik sesuai kebutuhan industri 4.0 untuk setiap konsentrasi keahlian (misalnya, scanner injeksi untuk TKR, perangkat studio digital untuk TAV/DKV, simulator jaringan untuk TKJ).</li>
+                            <li>Mengembangkan fasilitas Teaching Factory sebagai pusat produksi dan pelatihan berbasis proyek nyata.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Pengembangan Kelas Digital & Akses Internet:</strong>
+                        <ul>
+                            <li>Menyediakan fasilitas kelas yang mendukung blended learning, flipped classroom, dan collaborative learning.</li>
+                            <li>Memastikan akses internet yang stabil dan cepat di seluruh area sekolah untuk mendukung pembelajaran berbasis teknologi.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Pemanfaatan Platform Digital:</strong>
+                        <ul>
+                            <li>Mengadopsi Learning Management System (LMS) yang komprehensif untuk pengelolaan materi, tugas, dan asesmen.</li>
+                            <li>Pemanfaatan aplikasi pendukung pembelajaran lainnya (misalnya simulasi interaktif, software desain, software akuntansi) untuk efisiensi dan inovasi di masing-masing konsentrasi keahlian.</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            <div class="content-section">
+                <h3>Pilar 4: Kemitraan DUDI yang Solid</h3>
+                <ul>
+                    <li><strong>MoU & Perjanjian Kerja Sama Strategis:</strong>
+                        <ul>
+                            <li>Meningkatkan jumlah dan kualitas MoU dengan DUDI terkemuka untuk program magang, penyerapan lulusan, beasiswa, dan dukungan sarpras, yang spesifik untuk setiap konsentrasi keahlian.</li>
+                            <li>Membangun kemitraan jangka panjang yang meliputi transfer teknologi dan keahlian dari DUDI ke sekolah.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Co-creation & Co-delivery:</strong>
+                        <ul>
+                            <li>Melibatkan DUDI secara aktif dalam pengembangan kurikulum, penyusunan materi ajar, dan pengajaran praktis di sekolah atau industri untuk setiap konsentrasi keahlian.</li>
+                            <li>Memfasilitasi DUDI untuk berinvestasi dalam fasilitas Teaching Factory atau laboratorium sekolah.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Program Inkubasi & Kewirausahaan:</strong>
+                        <ul>
+                            <li>Mengembangkan program inkubasi bisnis bagi siswa, melibatkan mentor DUDI untuk menumbuhkan jiwa kewirausahaan dan membantu merintis usaha yang relevan dengan konsentrasi keahlian mereka.</li>
+                            <li>Mengadakan kompetisi inovasi dan startup di kalangan siswa dengan dukungan DUDI.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Dukungan Penempatan & Monitoring Lulusan:</strong>
+                        <ul>
+                            <li>Membangun sistem informasi karir dan penempatan lulusan yang efektif untuk setiap konsentrasi keahlian.</li>
+                            <li>Melakukan monitoring dan evaluasi berkala terhadap kepuasan DUDI terhadap kinerja alumni.</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            <div class="content-section">
+                <h3>Pilar 5: Tata Kelola & Lingkungan Sekolah Kondusif</h3>
+                <ul>
+                    <li><strong>Manajemen Berbasis Data & Transparan:</strong>
+                        <ul>
+                            <li>Mengembangkan sistem informasi manajemen sekolah (SIMS) yang terintegrasi untuk pengelolaan data siswa, guru, sarpras, keuangan, dan kemitraan secara komprehensif.</li>
+                            <li>Meningkatkan akuntabilitas dalam pengelolaan anggaran melalui pelaporan yang transparan dan audit berkala.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Penguatan Budaya Mutu & Inovasi:</strong>
+                        <ul>
+                            <li>Mendorong setiap warga sekolah (guru, tendik, siswa) untuk berinovasi dan berkomitmen pada peningkatan kualitas berkelanjutan melalui penghargaan dan pengakuan.</li>
+                            <li>Menerapkan sistem manajemen mutu ISO untuk memastikan standar operasional yang tinggi.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Lingkungan Belajar Aman, Nyaman, & Inspiratif:</strong>
+                        <ul>
+                            <li>Menciptakan lingkungan sekolah yang bebas perundungan, ramah anak, dan mendukung kesehatan mental siswa.</li>
+                            <li>Menyediakan ruang-ruang kolaboratif dan area kreatif yang menginspirasi inovasi.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Partisipasi Aktif Masyarakat & Komite Sekolah:</strong>
+                        <ul>
+                            <li>Melibatkan orang tua dan komunitas lokal dalam mendukung program-program sekolah melalui komite sekolah yang aktif dan forum komunikasi rutin.</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div id="tab4" class="tab-content">
+            <h2>Bab 4: Target & Indikator Kinerja Utama (IKU)</h2>
+            <div class="content-section">
+                <h3>Target Tahunan Pengembangan (2025-2029)</h3>
+                <h4>Tahun 2025: Fase Konsolidasi & Perencanaan Awal</h4>
+                <ul>
+                    <li>Pengembangan dan validasi kurikulum 2 program keahlian unggulan (misal: TKR, TKJ) berbasis DUDI.</li>
+                    <li>50% guru dari semua konsentrasi keahlian tersertifikasi kompetensi industri dasar atau relevan.</li>
+                    <li>Modernisasi 2 laboratorium/bengkel utama (misal: Bengkel TKR, Lab TKJ) dengan peralatan baru.</li>
+                    <li>Peningkatan serapan lulusan (bekerja/wirausaha/melanjutkan) menjadi 75% dari semua konsentrasi keahlian.</li>
+                    <li>Penyusunan blueprint Teaching Factory untuk 1 program keahlian.</li>
+                </ul>
+                <h4>Tahun 2026: Fase Implementasi & Ekspansi</h4>
+                <ul>
+                    <li>Peluncuran Teaching Factory untuk 1 program keahlian dengan menghasilkan produk/jasa riil.</li>
+                    <li>75% guru dari semua konsentrasi keahlian tersertifikasi kompetensi industri menengah.</li>
+                    <li>Modernisasi seluruh laboratorium/bengkel yang ada di semua konsentrasi keahlian.</li>
+                    <li>Peningkatan serapan lulusan menjadi 80%.</li>
+                    <li>Penerapan Project-Based Learning pada 50% mata pelajaran praktik di semua program keahlian.</li>
+                </ul>
+                <h4>Tahun 2027: Fase Penguatan & Inovasi</h4>
+                <ul>
+                    <li>Pengembangan 1 program keahlian baru (misal: analisis data, pemrograman) atau konsentrasi keahlian digital.</li>
+                    <li>Seluruh guru memiliki sertifikasi kompetensi industri yang relevan dengan bidangnya.</li>
+                    <li>Penyediaan kelas digital lengkap dan akses internet optimal di seluruh area sekolah.</li>
+                    <li>Peningkatan serapan lulusan menjadi 85%.</li>
+                    <li>Implementasi sistem monitoring kepuasan DUDI terhadap lulusan secara berkala.</li>
+                </ul>
+                <h4>Tahun 2028: Fase Pematangan & Transformasi</h4>
+                <ul>
+                    <li>Pengembangan DUDI Center sebagai pusat riset terapan, inkubator kewirausahaan, dan layanan konsultasi industri, mencakup semua konsentrasi keahlian.</li>
+                    <li>Seluruh guru aktif dalam komunitas belajar profesional dan menghasilkan minimal 1 inovasi pembelajaran per tahun.</li>
+                    <li>Optimalisasi pemanfaatan platform digital dan LMS dalam seluruh proses pembelajaran dan administrasi.</li>
+                    <li>Peningkatan serapan lulusan menjadi 90%.</li>
+                    <li>SMK dikenal sebagai rujukan Teaching Factory dan pendidikan vokasi inovatif di tingkat regional.</li>
+                </ul>
+                <h4>Tahun 2029: Fase Keberlanjutan & Rujukan Nasional</h4>
+                <ul>
+                    <li>SMK Gajah Mada Banyuwangi menjadi rujukan nasional untuk Teaching Factory dan inovasi pembelajaran vokasi.</li>
+                    <li>Serapan lulusan mencapai 95% (bekerja, wirausaha, melanjutkan).</li>
+                    <li>Lulusan memiliki rata-rata gaji di atas UMR regional untuk bidang keahliannya.</li>
+                    <li>SMK mendapatkan akreditasi unggul (A) dan pengakuan luas dari industri dan masyarakat.</li>
+                    <li>Penyusunan peta jalan berkelanjutan untuk periode berikutnya (2030-2035).</li>
+                </ul>
+            </div>
+            <div class="content-section">
+                <h3>Indikator Kinerja Utama (IKU)</h3>
+                <ul>
+                    <li><strong>IKU 1: Persentase Lulusan yang Bekerja/Wirausaha/Melanjutkan:</strong>
+                        <ul>
+                            <li>Target 2025: 75%</li>
+                            <li>Target 2029: 95%</li>
+                            <li>Satuan: % dari total lulusan</li>
+                        </ul>
+                    </li>
+                    <li><strong>IKU 2: Tingkat Kepuasan DUDI terhadap Kompetensi Lulusan:</strong>
+                        <ul>
+                            <li>Target 2025: Indeks >3.5 (skala 5)</li>
+                            <li>Target 2029: Indeks >4.5 (skala 5)</li>
+                            <li>Satuan: Rata-rata indeks kepuasan DUDI</li>
+                        </ul>
+                    </li>
+                    <li><strong>IKU 3: Persentase Guru Bersertifikasi Kompetensi Industri:</strong>
+                        <ul>
+                            <li>Target 2025: 50%</li>
+                            <li>Target 2029: 100%</li>
+                            <li>Satuan: % dari total guru produktif</li>
+                        </ul>
+                    </li>
+                    <li><strong>IKU 4: Relevansi Kurikulum dengan Standar DUDI:</strong>
+                        <ul>
+                            <li>Target 2025: >70% materi ajar terintegrasi</li>
+                            <li>Target 2029: >90% materi ajar terintegrasi</li>
+                            <li>Satuan: % materi ajar yang divalidasi DUDI</li>
+                        </ul>
+                    </li>
+                    <li><strong>IKU 5: Optimalisasi Penggunaan Sarpras Teknologi:</strong>
+                        <ul>
+                            <li>Target 2025: >60% pembelajaran praktik menggunakan peralatan modern/digital</li>
+                            <li>Target 2029: >85% pembelajaran praktik menggunakan peralatan modern/digital</li>
+                            <li>Satuan: % jam praktik menggunakan teknologi modern</li>
+                        </ul>
+                    </li>
+                    <li><strong>IKU 6: Angka Partisipasi DUDI dalam Program Sekolah:</strong>
+                        <ul>
+                            <li>Target 2025: Minimal 3 DUDI aktif per program keahlian</li>
+                            <li>Target 2029: Minimal 5 DUDI aktif per program keahlian, termasuk co-creation & co-delivery</li>
+                            <li>Satuan: Jumlah DUDI mitra aktif per program keahlian</li>
+                        </ul>
+                    </li>
+                    <li><strong>IKU 7: Tingkat Kemandirian dan Kewirausahaan Lulusan:</strong>
+                        <ul>
+                            <li>Target 2025: 10% lulusan berwirausaha atau terlibat dalam startup.</li>
+                            <li>Target 2029: 20% lulusan berwirausaha atau terlibat dalam startup.</li>
+                            <li>Satuan: % lulusan yang berwirausaha mandiri atau terlibat dalam ekosistem startup</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            <div class="content-section">
+                <h3>Mekanisme Monitoring dan Evaluasi</h3>
+                <ul>
+                    <li><strong>Rapat Tinjauan Manajemen (Quarterly):</strong> Melibatkan seluruh tim manajemen, perwakilan guru, dan komite sekolah untuk mengevaluasi progres capaian IKU, mengidentifikasi kendala, dan melakukan penyesuaian strategi. Hasil tinjauan didokumentasikan.</li>
+                    <li><strong>Survei Kepuasan Berkelanjutan:</strong> Rutin dilakukan kepada DUDI, alumni, siswa, dan orang tua (tahunan) untuk mendapatkan umpan balik komprehensif. Data survei dianalisis dan menjadi masukan perbaikan.</li>
+                    <li><strong>Audit Internal & Eksternal:</strong> Peninjauan oleh tim independen (internal) dan pihak DUDI/lembaga akreditasi (eksternal) terkait implementasi Peta Jalan dan pencapaian standar mutu. Dilakukan secara berkala (misal: setiap 2 tahun).</li>
+                    <li><strong>Benchmarking:</strong> Perbandingan kinerja dengan SMK unggulan lain atau standar industri terbaik untuk identifikasi area perbaikan dan pengembangan inovasi. Dilakukan setiap tahun.</li>
+                    <li><strong>Sistem Informasi Data Terintegrasi:</strong> Mengembangkan dan menggunakan platform digital untuk pengumpulan, analisis, dan visualisasi data IKU secara real-time, memudahkan monitoring dan pengambilan keputusan.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div id="tab5" class="tab-content">
+            <h2>Bab 5: Diagram Alir Implementasi & Keberlanjutan</h2>
+            <div class="content-section">
+                <h3>Diagram Alir Umum Implementasi Peta Jalan (2025-2029)</h3>
+                <div class="flowchart-container">
+                    <div class="flow-node start-end">START (2025)</div>
+                    <div class="flow-arrow"></div>
+
+                    <div class="flow-node">Analisis Kebutuhan & Perencanaan Tahunan</div>
+                    <div class="flow-arrow"></div>
+
+                    <div class="flow-node process-group">
+                        <strong>PILAR 1: KURIKULUM & PEMBELAJARAN</strong>
+                        <div class="flow-lane">
+                            <div class="flow-sub-node">Revisi Kurikulum (DUDI, Digital, Green Skills)</div>
+                            <div class="flow-sub-node">Implementasi Teaching Factory & PjBL</div>
+                            <div class="flow-sub-node">Integrasi Soft Skills & Karakter</div>
+                        </div>
+                    </div>
+                    <div class="flow-arrow"></div>
+
+                    <div class="flow-node process-group">
+                        <strong>PILAR 2: PENGEMBANGAN SDM (GURU & TENDIK)</strong>
+                        <div class="flow-lane">
+                            <div class="flow-sub-node">Pelatihan & Sertifikasi Industri</div>
+                            <div class="flow-sub-node">Magang Guru di DUDI</div>
+                            <div class="flow-sub-node">Pengembangan Inovasi Pedagogis</div>
+                        </div>
+                    </div>
+                    <div class="flow-arrow"></div>
+
+                    <div class="flow-node process-group">
+                        <strong>PILAR 3: OPTIMALISASI SARPRAS & TEKNOLOGI</strong>
+                        <div class="flow-lane">
+                            <div class="flow-sub-node">Modernisasi Bengkel/Lab Konsentrasi Keahlian</div>
+                            <div class="flow-sub-node">Pengembangan Kelas Digital & Infrastruktur Jaringan</div>
+                            <div class="flow-sub-node">Pemanfaatan LMS & Aplikasi Pembelajaran</div>
+                        </div>
+                    </div>
+                    <div class="flow-arrow"></div>
+
+                    <div class="flow-node process-group">
+                        <strong>PILAR 4: KEMITRAAN DUDI STRATEGIS</strong>
+                        <div class="flow-lane">
+                            <div class="flow-sub-node">Co-creation Kurikulum & Sumber Daya</div>
+                            <div class="flow-sub-node">Program Magang & Penyerapan Lulusan</div>
+                            <div class="flow-sub-node">Inkubasi Kewirausahaan Bersama DUDI</div>
+                        </div>
+                    </div>
+                    <div class="flow-arrow"></div>
+
+                    <div class="flow-node process-group">
+                        <strong>PILAR 5: TATA KELOLA & LINGKUNGAN KONDUSIF</strong>
+                        <div class="flow-lane">
+                            <div class="flow-sub-node">Manajemen Berbasis Data & Transparan</div>
+                            <div class="flow-sub-node">Penguatan Budaya Mutu & Inovasi</div>
+                            <div class="flow-sub-node">Lingkungan Belajar Inklusif & Inspiratif</div>
+                        </div>
+                    </div>
+                    <div class="flow-arrow"></div>
+
+                    <div class="flow-node decision">Monitoring & Evaluasi Capaian IKU (Tahunan)?</div>
+                    <div class="decision-branch-wrapper">
+                        <div class="decision-lines">
+                            <div class="decision-line-path left"><span class="decision-label left">Ya</span></div>
+                            <div class="decision-line-path right"><span class="decision-label right">Tidak</span></div>
+                        </div>
+                        <div class="decision-horizontal-join"></div>
+                    </div>
+                    
+                    <div class="flow-parallel-nodes">
+                        <div class="flow-node">Lanjut ke Fase Berikutnya / Optimalisasi</div>
+                        <div class="flow-node">Revisi Strategi & Program (Plan-Do-Check-Act)</div>
+                    </div>
+                    
+                    <div class="flow-arrow"></div>
+                    <div class="flow-node start-end">END (2029) / Perencanaan Peta Jalan Berikutnya</div>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h3>Prinsip Keberlanjutan Peta Jalan</h3>
+                <ul>
+                    <li><strong>Kemitraan Strategis Jangka Panjang:</strong> Membangun hubungan yang kuat dan saling menguntungkan dengan DUDI, pemerintah, dan asosiasi profesi untuk memastikan dukungan berkelanjutan, khususnya untuk semua konsentrasi keahlian yang dimiliki SMK Gajah Mada Banyuwangi.</li>
+                    <li><strong>Inovasi Berkelanjutan:</strong> Mendorong budaya riset terapan dan inovasi di kalangan guru dan siswa, serta secara proaktif mengadopsi teknologi dan metode pembelajaran terbaru yang relevan dengan kebutuhan industri.</li>
+                    <li><strong>Pengembangan Kapasitas Internal:</strong> Membangun kapasitas SDM sekolah (guru, tendik, kepala sekolah) agar mampu menjadi agen perubahan dan melanjutkan program-program tanpa ketergantungan eksternal yang berlebihan.</li>
+                    <li><strong>Fleksibilitas & Adaptabilitas:</strong> Peta jalan harus bersifat dinamis, memungkinkan penyesuaian cepat terhadap perubahan kebutuhan industri, kebijakan pemerintah, dan kondisi sosial-ekonomi.</li>
+                    <li><strong>Pendanaan Beragam:</strong> Mengembangkan strategi pendanaan yang tidak hanya bergantung pada APBN, tetapi juga melibatkan DUDI, program CSR, alumni, dan unit Teaching Factory yang menghasilkan pendapatan.</li>
+                    <li><strong>Penguatan Budaya Mutu:</strong> Menanamkan kesadaran akan pentingnya kualitas dan standar yang berkelanjutan di setiap aspek operasional sekolah.</li>
+                </ul>
+            </div>
+            <div class="content-section">
+                <h3>Manajemen Risiko</h3>
+                <ul>
+                    <li><strong>Risiko Perubahan Kebijakan Pemerintah:</strong>
+                        <ul>
+                            <li>Mitigasi: Membangun komunikasi yang kuat dengan pembuat kebijakan dan memiliki fleksibilitas dalam adaptasi program.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Risiko Keterbatasan Anggaran:</strong>
+                        <ul>
+                            <li>Mitigasi: Diversifikasi sumber pendanaan (DUDI, CSR, Teaching Factory), efisiensi penggunaan anggaran, dan pengajuan proposal hibah kompetitif.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Risiko Resistensi Perubahan dari Internal (Guru/Tendik):</strong>
+                        <ul>
+                            <li>Mitigasi: Sosialisasi intensif, pelatihan berkelanjutan, insentif, dan pelibatan aktif dalam proses perencanaan dan implementasi.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Risiko Perkembangan Teknologi yang Cepat:</strong>
+                        <ul>
+                            <li>Mitigasi: Kurikulum adaptif, pelatihan guru berkala, dan investasi bertahap pada teknologi yang paling relevan.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Risiko Kesenjangan Kualitas Kemitraan DUDI:</strong>
+                        <ul>
+                            <li>Mitigasi: Seleksi DUDI mitra yang kredibel, perjanjian kerja sama yang jelas, dan evaluasi berkala terhadap kemitraan.</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer">
+            <img src="LOGO_GM.png" alt="Logo SMK Gajah Mada Banyuwangi" class="school-logo-small">
+            SMK Gajah Mada Banyuwangi &copy; 2025 | Disusun oleh Tim Pengembang Pendidikan
+        </div>
+    </div>
+
+    <script>
+        function showRoadmap() {
+            document.getElementById('cover-page').style.display = 'none';
+            document.getElementById('roadmapContainer').style.display = 'block';
+            document.getElementById('roadmapContainer').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const tabs = document.querySelectorAll('.tab-button');
+            const tabContents = document.querySelectorAll('.tab-content');
+
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    tabs.forEach(item => item.classList.remove('active'));
+                    tabContents.forEach(item => item.classList.remove('active'));
+                    tab.classList.add('active');
+                    const targetTab = document.getElementById(tab.dataset.tab);
+                    if (targetTab) {
+                        targetTab.classList.add('active');
+                    }
+                });
+            });
+
+            if (tabs.length > 0) {
+                tabs[0].click();
+            }
+        });
+    </script>
+</body>
+</html>
